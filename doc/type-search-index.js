@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"ki305.Batiukov.lab5","l":"CalcException","k":"13"},{"p":"ki305.Batiukov.lab5","l":"Equations"},{"p":"ki305.Batiukov.lab5","l":"Lab5App"}];updateSearchResults();
